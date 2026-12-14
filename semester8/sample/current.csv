@@ -34,3 +34,73 @@
 2024,101,7,S703,Business Analytics,33,40,51,60,Regular,Present,Present,DEMO-A,89,9,18,3
 2024,101,7,S704,Professional Ethics,32,40,47,60,Regular,Present,Present,DEMO-A,94,9,,3
 2024,101,7,S705,IT Strategy,35,40,55,60,Regular,Present,Present,DEMO-A,88,9,,3
+2024,102,1,S101,Programming I,24,40,34,60,Regular,Present,Present,DEMO-A,70,7,13,3
+2024,102,1,S102,Mathematics I,22,40,33,60,Regular,Present,Present,DEMO-A,73,6,,3
+2024,102,1,S103,Digital Logic,21,40,31,60,Regular,Present,Present,DEMO-A,61,6,11,3
+2024,102,1,S104,English,22,40,32,60,Regular,Present,Present,DEMO-A,64,6,,3
+2024,102,1,S105,Computer Fundamentals,19,40,33,60,Regular,Present,Present,DEMO-A,60,6,,3
+2024,102,2,S201,Programming II,27,40,39,60,Regular,Present,Present,DEMO-A,74,7,15,3
+2024,102,2,S202,Mathematics II,22,40,31,60,Regular,Present,Present,DEMO-A,69,6,,3
+2024,102,2,S203,Web Technology,21,40,33,60,Regular,Present,Present,DEMO-A,69,7,13,3
+2024,102,2,S204,Accounting,20,40,31,60,Regular,Present,Present,DEMO-A,63,6,,3
+2024,102,2,S205,Discrete Structures,23,40,39,60,Regular,Present,Present,DEMO-A,70,7,,3
+2024,102,3,S301,Data Structures,23,40,37,60,Regular,Present,Present,DEMO-A,72,6,12,3
+2024,102,3,S302,Statistics,25,40,42,60,Regular,Present,Present,DEMO-A,77,7,,3
+2024,102,3,S303,Computer Architecture,23,40,37,60,Regular,Present,Present,DEMO-A,72,6,13,3
+2024,102,3,S304,Database Systems,25,40,40,60,Regular,Present,Present,DEMO-A,81,7,,3
+2024,102,3,S305,Communication,22,40,35,60,Regular,Present,Present,DEMO-A,64,7,,3
+2024,102,4,S401,Algorithms,26,40,36,60,Regular,Present,Present,DEMO-A,72,7,13,3
+2024,102,4,S402,Operating Systems,20,40,31,60,Regular,Present,Present,DEMO-A,69,7,,3
+2024,102,4,S403,Computer Networks,24,40,35,60,Regular,Present,Present,DEMO-A,69,7,13,3
+2024,102,4,S404,Software Engineering,22,40,36,60,Regular,Present,Present,DEMO-A,68,7,,3
+2024,102,4,S405,Numerical Methods,25,40,38,60,Regular,Present,Present,DEMO-A,74,8,,3
+2024,102,5,S501,Web Development,25,40,38,60,Regular,Present,Present,DEMO-A,74,7,14,3
+2024,102,5,S502,Information Systems,26,40,38,60,Regular,Present,Present,DEMO-A,72,7,,3
+2024,102,5,S503,Artificial Intelligence,24,40,39,60,Regular,Present,Present,DEMO-A,76,6,13,3
+2024,102,5,S504,Computer Graphics,28,40,42,60,Regular,Present,Present,DEMO-A,81,7,,3
+2024,102,5,S505,Research Methods,27,40,38,60,Regular,Present,Present,DEMO-A,81,7,,3
+2024,102,6,S601,Machine Learning,25,40,37,60,Regular,Present,Present,DEMO-A,73,7,14,3
+2024,102,6,S602,Network Security,25,40,41,60,Regular,Present,Present,DEMO-A,78,8,,3
+2024,102,6,S603,Data Mining,24,40,39,60,Regular,Present,Present,DEMO-A,74,7,13,3
+2024,102,6,S604,Mobile Development,26,40,39,60,Regular,Present,Present,DEMO-A,73,7,,3
+2024,102,6,S605,IT Project Management,24,40,36,60,Regular,Present,Present,DEMO-A,74,7,,3
+2024,102,7,S701,Deep Learning,26,40,39,60,Regular,Present,Present,DEMO-A,75,7,14,3
+2024,102,7,S702,Cloud Fundamentals,28,40,41,60,Regular,Present,Present,DEMO-A,81,8,,3
+2024,102,7,S703,Business Analytics,26,40,38,60,Regular,Present,Present,DEMO-A,72,7,14,3
+2024,102,7,S704,Professional Ethics,26,40,40,60,Regular,Present,Present,DEMO-A,80,7,,3
+2024,102,7,S705,IT Strategy,26,40,39,60,Regular,Present,Present,DEMO-A,75,7,,3
+2024,103,1,S101,Programming I,34,40,49,60,Regular,Present,Present,DEMO-A,94,9,18,3
+2024,103,1,S102,Mathematics I,36,40,54,60,Regular,Present,Present,DEMO-A,100,10,,3
+2024,103,1,S103,Digital Logic,33,40,50,60,Regular,Present,Present,DEMO-A,95,9,18,3
+2024,103,1,S104,English,30,40,46,60,Regular,Present,Present,DEMO-A,90,9,,3
+2024,103,1,S105,Computer Fundamentals,34,40,51,60,Regular,Present,Present,DEMO-A,93,9,,3
+2024,103,2,S201,Programming II,33,40,50,60,Regular,Present,Present,DEMO-A,92,9,18,3
+2024,103,2,S202,Mathematics II,30,40,46,60,Regular,Present,Present,DEMO-A,85,8,,3
+2024,103,2,S203,Web Technology,32,40,46,60,Regular,Present,Present,DEMO-A,90,9,17,3
+2024,103,2,S204,Accounting,33,40,49,60,Regular,Present,Present,DEMO-A,93,9,,3
+2024,103,2,S205,Discrete Structures,32,40,47,60,Regular,Present,Present,DEMO-A,91,8,,3
+2024,103,3,S301,Data Structures,32,40,46,60,Regular,Present,Present,DEMO-A,89,9,17,3
+2024,103,3,S302,Statistics,32,40,52,60,Regular,Present,Present,DEMO-A,94,9,,3
+2024,103,3,S303,Computer Architecture,32,40,52,60,Regular,Present,Present,DEMO-A,95,9,18,3
+2024,103,3,S304,Database Systems,33,40,50,60,Regular,Present,Present,DEMO-A,92,9,,3
+2024,103,3,S305,Communication,33,40,52,60,Regular,Present,Present,DEMO-A,99,9,,3
+2024,103,4,S401,Algorithms,35,40,52,60,Regular,Present,Present,DEMO-A,96,9,18,3
+2024,103,4,S402,Operating Systems,31,40,47,60,Regular,Present,Present,DEMO-A,87,9,,3
+2024,103,4,S403,Computer Networks,33,40,52,60,Regular,Present,Present,DEMO-A,92,9,17,3
+2024,103,4,S404,Software Engineering,34,40,51,60,Regular,Present,Present,DEMO-A,94,9,,3
+2024,103,4,S405,Numerical Methods,34,40,51,60,Regular,Present,Present,DEMO-A,91,9,,3
+2024,103,5,S501,Web Development,29,40,48,60,Regular,Present,Present,DEMO-A,87,8,16,3
+2024,103,5,S502,Information Systems,32,40,46,60,Regular,Present,Present,DEMO-A,88,9,,3
+2024,103,5,S503,Artificial Intelligence,28,40,42,60,Regular,Present,Present,DEMO-A,85,8,15,3
+2024,103,5,S504,Computer Graphics,32,40,48,60,Regular,Present,Present,DEMO-A,91,9,,3
+2024,103,5,S505,Research Methods,29,40,46,60,Regular,Present,Present,DEMO-A,85,8,,3
+2024,103,6,S601,Machine Learning,28,40,46,60,Regular,Present,Present,DEMO-A,87,8,16,3
+2024,103,6,S602,Network Security,32,40,46,60,Regular,Present,Present,DEMO-A,89,8,,3
+2024,103,6,S603,Data Mining,29,40,44,60,Regular,Present,Present,DEMO-A,88,8,16,3
+2024,103,6,S604,Mobile Development,32,40,48,60,Regular,Present,Present,DEMO-A,94,9,,3
+2024,103,6,S605,IT Project Management,30,40,43,60,Regular,Present,Present,DEMO-A,85,8,,3
+2024,103,7,S701,Deep Learning,28,40,44,60,Regular,Present,Present,DEMO-A,86,8,15,3
+2024,103,7,S702,Cloud Fundamentals,30,40,48,60,Regular,Present,Present,DEMO-A,87,9,,3
+2024,103,7,S703,Business Analytics,28,40,44,60,Regular,Present,Present,DEMO-A,82,8,15,3
+2024,103,7,S704,Professional Ethics,27,40,44,60,Regular,Present,Present,DEMO-A,88,8,,3
+2024,103,7,S705,IT Strategy,28,40,45,60,Regular,Present,Present,DEMO-A,89,8,,3
