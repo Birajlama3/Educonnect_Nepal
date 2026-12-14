@@ -1,0 +1,117 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Semester 8 | Local estimates</title><style>
+body{font:16px system-ui;color:#153245;background:#edf4f5;max-width:960px;margin:5% auto;padding:16px}
+header{background:#123449;color:white;border-radius:18px;padding:25px}b{color:#7fe4cd;letter-spacing:2px}
+table{width:100%;background:white;border-collapse:collapse}td,th{padding:12px;text-align:left;border-bottom:1px solid #dde9ee}
+th{color:#116957}details,select{padding:14px;background:white;border-radius:10px;margin:15px 0}div{overflow:auto}</style>
+<header><b>BIT / LOCAL ESTIMATES</b><h1>Semester 8 estimates</h1>1 students · 4 subjects · 2 exams per subject</header>
+<p>Exploratory estimates only. Keep this report private. It contains all student IDs.</p>
+<label>Student <select id=pick></select></label><div id=results><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Batch</th>
+      <th>Student</th>
+      <th>Subject</th>
+      <th>Pre-final %</th>
+      <th>Final %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2027</td>
+      <td>101</td>
+      <td>NLP</td>
+      <td>72.7</td>
+      <td>75.8</td>
+    </tr>
+    <tr>
+      <td>2027</td>
+      <td>101</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>72.2</td>
+      <td>73.6</td>
+    </tr>
+    <tr>
+      <td>2027</td>
+      <td>101</td>
+      <td>Supply Chain Analytics</td>
+      <td>76.3</td>
+      <td>77.8</td>
+    </tr>
+    <tr>
+      <td>2027</td>
+      <td>101</td>
+      <td>Management and Entrepreneurship</td>
+      <td>73.9</td>
+      <td>77.4</td>
+    </tr>
+  </tbody>
+</table></div>
+<details open><summary>Model check · batch 2023 · 21 students</summary>
+<p>Trained on 42 earlier students. Average absolute error in percentage points. Lower is better. Compare Ridge with the earlier batch mean for each exam. Predictions above use Ridge refitted on all 63 completed records.</p>
+<div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Subject</th>
+      <th>Exam</th>
+      <th>Ridge MAE</th>
+      <th>Mean baseline MAE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NLP</td>
+      <td>Pre-final</td>
+      <td>4.2</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td>Distributed and Cloud Computing</td>
+      <td>Pre-final</td>
+      <td>3.3</td>
+      <td>8.2</td>
+    </tr>
+    <tr>
+      <td>Supply Chain Analytics</td>
+      <td>Pre-final</td>
+      <td>4.1</td>
+      <td>6.2</td>
+    </tr>
+    <tr>
+      <td>Management and Entrepreneurship</td>
+      <td>Pre-final</td>
+      <td>3.7</td>
+      <td>8.2</td>
+    </tr>
+    <tr>
+      <td>NLP</td>
+      <td>Final</td>
+      <td>4.8</td>
+      <td>9.2</td>
+    </tr>
+    <tr>
+      <td>Distributed and Cloud Computing</td>
+      <td>Final</td>
+      <td>4.3</td>
+      <td>8.0</td>
+    </tr>
+    <tr>
+      <td>Supply Chain Analytics</td>
+      <td>Final</td>
+      <td>5.9</td>
+      <td>6.6</td>
+    </tr>
+    <tr>
+      <td>Management and Entrepreneurship</td>
+      <td>Final</td>
+      <td>4.9</td>
+      <td>9.8</td>
+    </tr>
+  </tbody>
+</table></div></details>
+<script>
+const box=document.querySelector('#pick'), rows=[...document.querySelectorAll('#results tbody tr')];
+const key=r=>r.cells[0].textContent+' / '+r.cells[1].textContent;
+for(const id of new Set(rows.map(key)))box.add(new Option(id,id));
+box.onchange=()=>rows.forEach(r=>r.hidden=key(r)!==box.value);box.onchange();
+</script>

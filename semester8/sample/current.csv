@@ -1,0 +1,36 @@
+﻿batch_year,student_id,semester,subject_code,subject_name,pre_marks,pre_full,final_marks,final_full,attempt,pre_status,final_status,curriculum,attendance_pct,assignment_out_of_10,practical_out_of_20,credits
+2024,101,1,S101,Programming I,26,40,45,60,Regular,Present,Present,DEMO-A,89,7,14,3
+2024,101,1,S102,Mathematics I,25,40,40,60,Regular,Present,Present,DEMO-A,88,7,,3
+2024,101,1,S103,Digital Logic,28,40,38,60,Regular,Present,Present,DEMO-A,85,8,15,3
+2024,101,1,S104,English,26,40,42,60,Regular,Present,Present,DEMO-A,85,8,,3
+2024,101,1,S105,Computer Fundamentals,25,40,41,60,Regular,Present,Present,DEMO-A,79,7,,3
+2024,101,2,S201,Programming II,25,40,41,60,Regular,Present,Present,DEMO-A,91,7,14,3
+2024,101,2,S202,Mathematics II,29,40,39,60,Regular,Present,Present,DEMO-A,82,8,,3
+2024,101,2,S203,Web Technology,27,40,42,60,Regular,Present,Present,DEMO-A,85,8,15,3
+2024,101,2,S204,Accounting,27,40,40,60,Regular,Present,Present,DEMO-A,84,8,,3
+2024,101,2,S205,Discrete Structures,26,40,42,60,Regular,Present,Present,DEMO-A,81,8,,3
+2024,101,3,S301,Data Structures,26,40,41,60,Regular,Present,Present,DEMO-A,83,8,15,3
+2024,101,3,S302,Statistics,28,40,43,60,Regular,Present,Present,DEMO-A,78,8,,3
+2024,101,3,S303,Computer Architecture,30,40,44,60,Regular,Present,Present,DEMO-A,81,8,16,3
+2024,101,3,S304,Database Systems,27,40,39,60,Regular,Present,Present,DEMO-A,80,8,,3
+2024,101,3,S305,Communication,27,40,43,60,Regular,Present,Present,DEMO-A,81,8,,3
+2024,101,4,S401,Algorithms,27,40,43,60,Regular,Present,Present,DEMO-A,86,8,15,3
+2024,101,4,S402,Operating Systems,28,40,41,60,Regular,Present,Present,DEMO-A,83,8,,3
+2024,101,4,S403,Computer Networks,29,40,45,60,Regular,Present,Present,DEMO-A,79,8,16,3
+2024,101,4,S404,Software Engineering,30,40,44,60,Regular,Present,Present,DEMO-A,82,8,,3
+2024,101,4,S405,Numerical Methods,28,40,43,60,Regular,Present,Present,DEMO-A,92,8,,3
+2024,101,5,S501,Web Development,29,40,44,60,Regular,Present,Present,DEMO-A,95,8,16,3
+2024,101,5,S502,Information Systems,29,40,42,60,Regular,Present,Present,DEMO-A,82,8,,3
+2024,101,5,S503,Artificial Intelligence,31,40,45,60,Regular,Present,Present,DEMO-A,85,9,16,3
+2024,101,5,S504,Computer Graphics,27,40,44,60,Regular,Present,Present,DEMO-A,87,8,,3
+2024,101,5,S505,Research Methods,30,40,47,60,Regular,Present,Present,DEMO-A,83,9,,3
+2024,101,6,S601,Machine Learning,30,40,43,60,Regular,Present,Present,DEMO-A,82,8,16,3
+2024,101,6,S602,Network Security,32,40,45,60,Regular,Present,Present,DEMO-A,93,9,,3
+2024,101,6,S603,Data Mining,28,40,48,60,Regular,Present,Present,DEMO-A,85,8,16,3
+2024,101,6,S604,Mobile Development,31,40,45,60,Regular,Present,Present,DEMO-A,84,9,,3
+2024,101,6,S605,IT Project Management,29,40,47,60,Regular,Present,Present,DEMO-A,88,8,,3
+2024,101,7,S701,Deep Learning,30,40,49,60,Regular,Present,Present,DEMO-A,89,9,17,3
+2024,101,7,S702,Cloud Fundamentals,31,40,46,60,Regular,Present,Present,DEMO-A,94,9,,3
+2024,101,7,S703,Business Analytics,33,40,51,60,Regular,Present,Present,DEMO-A,89,9,18,3
+2024,101,7,S704,Professional Ethics,32,40,47,60,Regular,Present,Present,DEMO-A,94,9,,3
+2024,101,7,S705,IT Strategy,35,40,55,60,Regular,Present,Present,DEMO-A,88,9,,3

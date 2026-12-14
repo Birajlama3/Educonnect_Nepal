@@ -1,0 +1,9 @@
+subject_code,subject_name,exam,ridge_mae_pp,baseline_mae_pp
+NLP,Natural Language Processing,pre,6.06441508,9.64285714
+NLP,Natural Language Processing,final,5.21232806,8.03099017
+DCC,Distributed and Cloud Computing,pre,5.76574172,10.34580499
+DCC,Distributed and Cloud Computing,final,5.61560061,7.85714286
+SCA,Supply Chain Analytics,pre,4.99589393,8.25113379
+SCA,Supply Chain Analytics,final,6.58967777,7.85147392
+PME,Principles of Management and Entrepreneurship in IT,pre,6.20616785,10.01700680
+PME,Principles of Management and Entrepreneurship in IT,final,4.97799287,9.63529856

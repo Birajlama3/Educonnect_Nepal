@@ -1,0 +1,677 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Semester 8 | Synthetic demo</title><style>
+body{font:16px system-ui;color:#153245;background:#edf4f5;max-width:960px;margin:5% auto;padding:16px}
+header{background:#123449;color:white;border-radius:18px;padding:25px}b{color:#7fe4cd;letter-spacing:2px}
+table{width:100%;background:white;border-collapse:collapse}td,th{padding:12px;text-align:left;border-bottom:1px solid #dde9ee}
+th{color:#116957}details,select{padding:14px;background:white;border-radius:10px;margin:15px 0}div{overflow:auto}</style>
+<header><b>BIT / SYNTHETIC DEMO</b><h1>Semester 8 estimates</h1>21 students · 4 subjects · 2 exams per subject</header>
+<p>Exploratory estimates only. Keep this report private. It contains all student IDs.</p>
+<label>Student <select id=pick></select></label><div id=results><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Batch</th>
+      <th>Student</th>
+      <th>Subject</th>
+      <th>Pre-final %</th>
+      <th>Final %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2024</td>
+      <td>S001</td>
+      <td>NLP</td>
+      <td>83.8</td>
+      <td>86.2</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S001</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>82.2</td>
+      <td>83.3</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S001</td>
+      <td>Supply Chain Analytics</td>
+      <td>81.5</td>
+      <td>83.2</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S001</td>
+      <td>Management and Entrepreneurship</td>
+      <td>80.8</td>
+      <td>84.7</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S002</td>
+      <td>NLP</td>
+      <td>50.8</td>
+      <td>51.2</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S002</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>53.3</td>
+      <td>55.7</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S002</td>
+      <td>Supply Chain Analytics</td>
+      <td>55.8</td>
+      <td>60.2</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S002</td>
+      <td>Management and Entrepreneurship</td>
+      <td>52.6</td>
+      <td>52.4</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S003</td>
+      <td>NLP</td>
+      <td>75.9</td>
+      <td>77.1</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S003</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>75.5</td>
+      <td>76.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S003</td>
+      <td>Supply Chain Analytics</td>
+      <td>73.2</td>
+      <td>76.0</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S003</td>
+      <td>Management and Entrepreneurship</td>
+      <td>72.3</td>
+      <td>74.4</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S004</td>
+      <td>NLP</td>
+      <td>72.5</td>
+      <td>72.8</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S004</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>74.3</td>
+      <td>75.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S004</td>
+      <td>Supply Chain Analytics</td>
+      <td>71.0</td>
+      <td>73.6</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S004</td>
+      <td>Management and Entrepreneurship</td>
+      <td>70.2</td>
+      <td>70.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S005</td>
+      <td>NLP</td>
+      <td>85.2</td>
+      <td>85.8</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S005</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>85.7</td>
+      <td>86.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S005</td>
+      <td>Supply Chain Analytics</td>
+      <td>81.1</td>
+      <td>83.1</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S005</td>
+      <td>Management and Entrepreneurship</td>
+      <td>81.8</td>
+      <td>84.0</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S006</td>
+      <td>NLP</td>
+      <td>63.0</td>
+      <td>65.0</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S006</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>66.6</td>
+      <td>67.6</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S006</td>
+      <td>Supply Chain Analytics</td>
+      <td>67.5</td>
+      <td>67.0</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S006</td>
+      <td>Management and Entrepreneurship</td>
+      <td>63.6</td>
+      <td>62.4</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S007</td>
+      <td>NLP</td>
+      <td>67.1</td>
+      <td>67.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S007</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>69.7</td>
+      <td>70.8</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S007</td>
+      <td>Supply Chain Analytics</td>
+      <td>68.8</td>
+      <td>71.4</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S007</td>
+      <td>Management and Entrepreneurship</td>
+      <td>67.3</td>
+      <td>67.8</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S008</td>
+      <td>NLP</td>
+      <td>71.9</td>
+      <td>73.3</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S008</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>71.3</td>
+      <td>72.6</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S008</td>
+      <td>Supply Chain Analytics</td>
+      <td>70.1</td>
+      <td>72.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S008</td>
+      <td>Management and Entrepreneurship</td>
+      <td>68.4</td>
+      <td>70.3</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S009</td>
+      <td>NLP</td>
+      <td>66.8</td>
+      <td>68.6</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S009</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>68.7</td>
+      <td>69.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S009</td>
+      <td>Supply Chain Analytics</td>
+      <td>69.1</td>
+      <td>70.2</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S009</td>
+      <td>Management and Entrepreneurship</td>
+      <td>66.2</td>
+      <td>66.7</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S010</td>
+      <td>NLP</td>
+      <td>62.6</td>
+      <td>62.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S010</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>64.0</td>
+      <td>65.7</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S010</td>
+      <td>Supply Chain Analytics</td>
+      <td>62.9</td>
+      <td>67.1</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S010</td>
+      <td>Management and Entrepreneurship</td>
+      <td>61.3</td>
+      <td>61.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S011</td>
+      <td>NLP</td>
+      <td>67.5</td>
+      <td>69.6</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S011</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>65.5</td>
+      <td>66.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S011</td>
+      <td>Supply Chain Analytics</td>
+      <td>67.0</td>
+      <td>70.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S011</td>
+      <td>Management and Entrepreneurship</td>
+      <td>64.7</td>
+      <td>67.8</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S012</td>
+      <td>NLP</td>
+      <td>82.0</td>
+      <td>82.2</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S012</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>83.4</td>
+      <td>84.3</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S012</td>
+      <td>Supply Chain Analytics</td>
+      <td>77.5</td>
+      <td>79.3</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S012</td>
+      <td>Management and Entrepreneurship</td>
+      <td>77.8</td>
+      <td>78.8</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S013</td>
+      <td>NLP</td>
+      <td>82.7</td>
+      <td>84.0</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S013</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>83.1</td>
+      <td>84.3</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S013</td>
+      <td>Supply Chain Analytics</td>
+      <td>78.6</td>
+      <td>79.2</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S013</td>
+      <td>Management and Entrepreneurship</td>
+      <td>77.8</td>
+      <td>79.0</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S014</td>
+      <td>NLP</td>
+      <td>91.5</td>
+      <td>92.6</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S014</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>91.6</td>
+      <td>92.0</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S014</td>
+      <td>Supply Chain Analytics</td>
+      <td>84.4</td>
+      <td>84.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S014</td>
+      <td>Management and Entrepreneurship</td>
+      <td>84.7</td>
+      <td>86.3</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S015</td>
+      <td>NLP</td>
+      <td>91.5</td>
+      <td>91.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S015</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>92.6</td>
+      <td>93.4</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S015</td>
+      <td>Supply Chain Analytics</td>
+      <td>85.1</td>
+      <td>86.8</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S015</td>
+      <td>Management and Entrepreneurship</td>
+      <td>86.9</td>
+      <td>88.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S016</td>
+      <td>NLP</td>
+      <td>55.3</td>
+      <td>55.8</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S016</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>57.2</td>
+      <td>58.7</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S016</td>
+      <td>Supply Chain Analytics</td>
+      <td>57.8</td>
+      <td>62.4</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S016</td>
+      <td>Management and Entrepreneurship</td>
+      <td>55.2</td>
+      <td>55.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S017</td>
+      <td>NLP</td>
+      <td>59.1</td>
+      <td>60.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S017</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>58.9</td>
+      <td>60.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S017</td>
+      <td>Supply Chain Analytics</td>
+      <td>61.0</td>
+      <td>65.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S017</td>
+      <td>Management and Entrepreneurship</td>
+      <td>58.3</td>
+      <td>60.0</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S018</td>
+      <td>NLP</td>
+      <td>79.8</td>
+      <td>80.0</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S018</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>81.6</td>
+      <td>82.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S018</td>
+      <td>Supply Chain Analytics</td>
+      <td>76.0</td>
+      <td>77.6</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S018</td>
+      <td>Management and Entrepreneurship</td>
+      <td>75.9</td>
+      <td>76.4</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S019</td>
+      <td>NLP</td>
+      <td>79.2</td>
+      <td>79.9</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S019</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>79.6</td>
+      <td>80.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S019</td>
+      <td>Supply Chain Analytics</td>
+      <td>75.3</td>
+      <td>77.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S019</td>
+      <td>Management and Entrepreneurship</td>
+      <td>74.9</td>
+      <td>76.4</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S020</td>
+      <td>NLP</td>
+      <td>75.8</td>
+      <td>77.2</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S020</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>74.4</td>
+      <td>75.7</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S020</td>
+      <td>Supply Chain Analytics</td>
+      <td>72.8</td>
+      <td>76.3</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S020</td>
+      <td>Management and Entrepreneurship</td>
+      <td>72.0</td>
+      <td>75.0</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S021</td>
+      <td>NLP</td>
+      <td>77.2</td>
+      <td>78.2</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S021</td>
+      <td>Distributed and Cloud Computing</td>
+      <td>79.3</td>
+      <td>80.5</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S021</td>
+      <td>Supply Chain Analytics</td>
+      <td>76.0</td>
+      <td>76.7</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>S021</td>
+      <td>Management and Entrepreneurship</td>
+      <td>74.9</td>
+      <td>75.3</td>
+    </tr>
+  </tbody>
+</table></div>
+<details open><summary>Model check · batch 2023 · 21 students</summary>
+<p>Trained on 42 earlier students. Average absolute error in percentage points. Lower is better. Compare Ridge with the earlier batch mean for each exam. Predictions above use Ridge refitted on all 63 completed records.</p>
+<div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Subject</th>
+      <th>Exam</th>
+      <th>Ridge MAE</th>
+      <th>Mean baseline MAE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NLP</td>
+      <td>Pre-final</td>
+      <td>4.2</td>
+      <td>9.4</td>
+    </tr>
+    <tr>
+      <td>Distributed and Cloud Computing</td>
+      <td>Pre-final</td>
+      <td>3.3</td>
+      <td>8.2</td>
+    </tr>
+    <tr>
+      <td>Supply Chain Analytics</td>
+      <td>Pre-final</td>
+      <td>4.1</td>
+      <td>6.2</td>
+    </tr>
+    <tr>
+      <td>Management and Entrepreneurship</td>
+      <td>Pre-final</td>
+      <td>3.7</td>
+      <td>8.2</td>
+    </tr>
+    <tr>
+      <td>NLP</td>
+      <td>Final</td>
+      <td>4.8</td>
+      <td>9.2</td>
+    </tr>
+    <tr>
+      <td>Distributed and Cloud Computing</td>
+      <td>Final</td>
+      <td>4.3</td>
+      <td>8.0</td>
+    </tr>
+    <tr>
+      <td>Supply Chain Analytics</td>
+      <td>Final</td>
+      <td>5.9</td>
+      <td>6.6</td>
+    </tr>
+    <tr>
+      <td>Management and Entrepreneurship</td>
+      <td>Final</td>
+      <td>4.9</td>
+      <td>9.8</td>
+    </tr>
+  </tbody>
+</table></div></details>
+<script>
+const box=document.querySelector('#pick'), rows=[...document.querySelectorAll('#results tbody tr')];
+const key=r=>r.cells[0].textContent+' / '+r.cells[1].textContent;
+for(const id of new Set(rows.map(key)))box.add(new Option(id,id));
+box.onchange=()=>rows.forEach(r=>r.hidden=key(r)!==box.value);box.onchange();
+</script>

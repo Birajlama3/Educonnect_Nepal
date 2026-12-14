@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>BIT | Semester 8</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff3f6;color:#142f46;font:16px/1.5 system-ui,sans-serif}
+main{max-width:910px;margin:32px auto;padding:0 18px}header,section{border-radius:16px;padding:22px 26px;margin-bottom:16px}
+header{background:#17354d;color:white}header strong{color:#9be5d6;letter-spacing:.09em;text-transform:uppercase;font-size:12px}
+h1{margin:10px 0;font-size:clamp(25px,4vw,36px);letter-spacing:-.03em}h2{font-size:19px;margin:0}
+p{margin:7px 0}header p{color:#dce9ef}section{background:white;border:1px solid #dce5ed}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+select{padding:7px 9px;border-radius:7px;background:#f0f6f7;border:1px solid #bdcfd8;color:#17354d;font:inherit}
+table{width:100%;border-collapse:collapse;margin-top:10px}td,th{text-align:right;padding:13px 6px;border-bottom:1px solid #dce5ed;font-variant-numeric:tabular-nums}
+td:first-child,th:first-child{text-align:left}th{color:#466471;font-size:13px}td b{color:#07695e;display:inline-block;min-width:58px}
+tbody:last-child tr:last-child td{border:0}#pred td:not(:first-child){font-weight:700;color:#07695e}
+.bar{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0}.bar div{flex:1 0 155px;background:#edf5f6;border-radius:9px;padding:12px 16px;color:#345762;font-size:14px}
+.bar div:first-child{background:#dfefeb}.bar b{display:block;color:#123c49;font-size:26px}
+small,section p,footer{color:#506573;font-size:14px}summary{cursor:pointer;color:#09685c;font-weight:600}
+@media(max-width:570px){main{margin:14px auto;padding:0 9px}header,section{padding:16px 12px}td,th{font-size:13px;padding:10px 4px}#pred td b{display:block}.bar{gap:7px}.bar div{flex:1 0 115px;padding:9px}}
+</style></head><body><main><header><strong>BIT &nbsp; / &nbsp; Synthetic data</strong><h1>Semester 8 estimates</h1><p>This example uses fictional marks. It cannot establish accuracy for your college.</p></header>
+<section><div class="row"><h2>Predicted marks</h2><label>Student <select id="pick"><option value="0">2024 / 101</option></select></label></div>
+<table id="pred"><thead><tr><th>Subject</th><th>Pre-final</th><th>Final</th></tr></thead><tbody id="student0"><tr><td><b>NLP</b>Natural Language Processing</td><td>76.9%</td><td>77.4%</td></tr><tr><td><b>DCC</b>Distributed and Cloud Computing</td><td>79.7%</td><td>80.2%</td></tr><tr><td><b>SCA</b>Supply Chain Analytics</td><td>78.0%</td><td>80.3%</td></tr><tr><td><b>PME</b>Principles of Management and Entrepreneurship in IT</td><td>79.3%</td><td>82.3%</td></tr></tbody></table>
+<small>Each percentage uses the exam’s own full marks. The model uses only semesters 1–7 for this student.</small></section>
+<section><h2>How far off were the predictions?</h2><p>Training used 42 students. Testing used 21 different students from 2023.</p>
+<div class="bar"><div>Ridge model<b>5.68 pts</b></div><div>Earlier batch average<b>8.95 pts</b></div></div>
+<p>Mean absolute error measures the average difference in percentage points. A smaller error is better.</p>
+<details><summary>View errors by subject</summary><table><thead><tr><th>Subject</th><th>Exam</th><th>Ridge</th><th>Average</th></tr></thead><tbody><tr><td>NLP</td><td>Pre-final</td><td>6.06</td><td>9.64</td></tr><tr><td>NLP</td><td>Final</td><td>5.21</td><td>8.03</td></tr><tr><td>DCC</td><td>Pre-final</td><td>5.77</td><td>10.35</td></tr><tr><td>DCC</td><td>Final</td><td>5.62</td><td>7.86</td></tr><tr><td>SCA</td><td>Pre-final</td><td>5.00</td><td>8.25</td></tr><tr><td>SCA</td><td>Final</td><td>6.59</td><td>7.85</td></tr><tr><td>PME</td><td>Pre-final</td><td>6.21</td><td>10.02</td></tr><tr><td>PME</td><td>Final</td><td>4.98</td><td>9.64</td></tr></tbody></table></details></section>
+<footer>Last successful run at 2026-12-13 16:06:41 local time. The final fit used 63 past students. Refresh this page after a successful CSV update.</footer></main><script>
+const pick=document.getElementById('pick');
+const select=()=>document.querySelectorAll('#pred tbody').forEach(g=>g.hidden=g.id!=='student'+pick.value);
+pick.addEventListener('change',select);select();
+</script></body></html>

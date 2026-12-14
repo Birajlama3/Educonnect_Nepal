@@ -1,0 +1,5 @@
+batch_year,student_id,subject_code,subject_name,pre_pct,final_pct
+2024,101,NLP,Natural Language Processing,76.94391003,77.44700372
+2024,101,DCC,Distributed and Cloud Computing,79.68923118,80.21102003
+2024,101,SCA,Supply Chain Analytics,78.03321383,80.31124990
+2024,101,PME,Principles of Management and Entrepreneurship in IT,79.31299986,82.25427619
