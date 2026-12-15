@@ -51,6 +51,8 @@ def draw(dest, params, scores, demo, current_path):
     data={'students':list(groups.values()),'eval':evaluation,'model':{k:params[k] for k in keys},
           'demo':demo,'stamp':datetime.now().astimezone().strftime('%d %b %Y, %H:%M:%S %Z'),'warning':''}
     template=TEMPLATE.read_text(encoding='utf-8')
+    from bit_compare import extend
+    template=extend(template,data,dest,current_path)
     if template.count('__REPORT_JSON__')!=1:
         raise ValueError("Template data marker is missing or duplicated.")
     (dest/'dashboard.html').write_text(template.replace('__REPORT_JSON__',to_json(data)),encoding='utf-8')
