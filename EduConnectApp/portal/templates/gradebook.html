@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block main %}
+<h1>Gradebook</h1>
+<section>{% if options %}<form class="toolbar"><select name="class" aria-label="Select class">{% for val,label in options %}<option value="{{ val }}" {% if key == val %}selected{% endif %}>{{ label }}</option>{% endfor %}</select><button>Open class</button></form>
+<a class="button" href="{% url 'classroom' batch subject.pk %}">Attendance & assignments →</a><h2>{{ subject.name }}</h2><p>Batch {{ batch }} · Semester {{ subject.semester }} · Regular attempt</p>
+<div class="scroll"><table><thead><tr><th>Student</th><th>Pre-board</th><th>Final</th><th>Attendance</th><th>Assignment</th><th>Practical</th><th></th></tr></thead>
+{% for s,m in roster %}<tr><td>{{ s.name }}<em>{{ s.sid }}</em></td>{% if m %}<td>{{ m.pre|default_if_none:'—' }} / {{ m.pre_full|floatformat:'-2' }}</td><td>{{ m.final|default_if_none:'—' }} / {{ m.final_full|floatformat:'-2' }}</td><td>{{ m.attendance|floatformat:'-1'|default:'—' }} %</td><td>{{ m.assignment|default_if_none:'—' }}</td><td>{{ m.practical|default_if_none:'—' }}</td>{% else %}<td colspan="5">No marks entered</td>{% endif %}<td><a href="{% url 'enter' s.pk subject.pk %}">{% if m %}Edit{% else %}Enter{% endif %} →</a></td></tr>{% empty %}<tr><td colspan="7">This batch has no students yet.</td></tr>{% endfor %}</table></div>
+{% else %}<p>No assigned classes yet. Ask an administrator to assign your batch and subject.</p>{% endif %}</section>
+{% endblock %}

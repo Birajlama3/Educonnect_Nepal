@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block main %}<div class="hero banner"><div><small>FAMILY DASHBOARD</small><h1>Student progress</h1><p>Only linked students are shown.</p></div></div>
+{% for link in links %}<section><h2>{{ link.student }}</h2><p>Batch {{ link.student.batch_id }}</p><a href="/students/{{ link.student_id }}/">Results and attendance →</a> &nbsp; <a href="/work/{{ link.student_id }}/">Assignments →</a></section>{% endfor %}
+<h2>School notices</h2>{% include 'news.html' %}{% endblock %}

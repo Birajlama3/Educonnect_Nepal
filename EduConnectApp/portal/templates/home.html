@@ -1,0 +1,10 @@
+{% extends 'base.html' %}{% block main %}
+<div class="hero banner"><div><small>KANTIPUR CITY COLLEGE · BIT</small><h1>EduConnect Nepal</h1><p>{{ active }} active students across the current batches</p></div><div class="actions"><a class="button light" href="/new/student/">＋ Register student</a><a class="button glass" href="/marks/">Enter marks →</a></div></div>
+<div class="stats"><section><small>Students</small><strong>{{ total }}</strong>Including past batches</section><section><small>Subjects</small><strong>{{ nsubjects }}</strong>Across eight semesters</section><section><small>Mark records</small><strong>{{ nmarks }}</strong>Regular attempts</section><section><small>Estimates</small><strong>{{ npred }}</strong>Final board estimates</section></div>
+<div class="grid"><section><div class="heading"><h2>Active students</h2><a href="/students/">View all →</a></div>
+{% for s in students %}<a href="{% url 'profile' s.pk %}" class="line"><b class="avatar">{{ s.sid|slice:":3" }}</b><span>{{ s.name }}<em>Batch {{ s.batch_id }}</em></span><span class="end">View results →</span></a>{% empty %}<p>Register a student to begin.</p>{% endfor %}
+</section><section><div class="heading"><h2>Semester 8 outlook</h2><a href="/predictions/">Details →</a></div><p>Mean predicted final by subject</p>
+{% for x in scores %}<div class="meter"><b title="{{ x.subject__name }}">{{ x.subject_id }}</b><div><i style="width:{{ x.avg|floatformat:'2u' }}%"></i></div><b>{{ x.avg|floatformat:1 }}%</b></div>{% empty %}<p>No complete records yet.</p>{% endfor %}</section></div>
+<section><div class="heading"><h2>Recent grade changes</h2><a href="/setup/">Manage teaching →</a></div>
+{% for x in changes %}<div class="line"><b>{{ x.student_id }} · {{ x.subject_id }}</b><span>Pre-final {{ x.after.pre|default_if_none:'—' }} &nbsp; Final {{ x.after.final|default_if_none:'—' }}</span><span class="end">{{ x.actor }} · {{ x.created|date:'d M, H:i' }}</span></div>{% empty %}<p>Changes made in the gradebook will appear here.</p>{% endfor %}</section>
+{% endblock %}

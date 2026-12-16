@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block main %}<section class="narrow"><a href="{{ back }}">← Back</a><h1>{{ title }}</h1><p>{{ description }}</p><form method="post">{% csrf_token %}{{ form.as_p }}<p class="fine">{{ notes }}</p><button>Save changes</button> &nbsp; <a href="{{ back }}">Cancel</a></form></section>{% endblock %}

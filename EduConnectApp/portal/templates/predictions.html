@@ -1,0 +1,4 @@
+{% extends 'base.html' %}{% block main %}
+<div class="heading"><h1>Final board estimates · 2022</h1><form method="post">{% csrf_token %}<button>Export CSV ↓</button></form></div>
+<section><h2>Semester 8 · Ridge regression</h2><p>The pre-board score is a recorded input. The final estimate is a forecast for academic review only. It does not award a grade.</p><a href="/models/">View held-out performance →</a></section>
+<section>{% include "scores.html" %}</section>{% endblock %}

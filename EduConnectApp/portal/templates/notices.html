@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block main %}<h1>Notice board</h1>
+{% if user.is_superuser %}<section><details><summary>Post an announcement for all accounts</summary><form method="post">{% csrf_token %}{{ form.as_p }}<button>Publish</button></form></details></section>{% endif %}{% include 'news.html' %}{% endblock %}

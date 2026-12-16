@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block main %}
+<div class="login"><aside class="hero"><div class="brand"><i>◈</i> EduConnect Nepal</div><div><small>ACADEMIC PORTAL</small><h1>From first term<br>to final results.</h1><p>Manage classes, record marks and explore semester eight predictions.</p></div><small>BIT &nbsp; / &nbsp; LOCAL DEMO</small></aside>
+<section><small>ACCOUNT ACCESS</small><h1>Sign in</h1><p>Use the account details from your first launch.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button>Sign in &nbsp; →</button></form><p class="fine">Admin, teacher, parent and student accounts use this page. Sample data only.</p></section></div>
+{% endblock %}

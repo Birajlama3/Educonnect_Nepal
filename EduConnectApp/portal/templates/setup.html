@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block main %}<h1>Academic setup</h1>
+<div class="grid"><section><h2>Accounts</h2><p>Register a student before creating their login.</p><div class="actions"><a href="/new/student/">＋ Student</a><a href="/new/login/">＋ Student login</a><a href="/new/parent/">＋ Parent login</a><a href="/new/teacher/">＋ Teacher</a></div>
+<p><a href="/admin/auth/user/">Manage accounts & passwords →</a></p></section>
+<section><h2>Curriculum</h2><p>{{ batches|length }} batches · {{ subjects|length }} subjects</p><div class="actions"><a href="/new/batch/">＋ Batch</a><a href="/new/subject/">＋ Subject</a></div><p>New batches use the same BIT subjects.</p></section></div>
+<section><div class="heading"><h2>Teaching assignments</h2><a class="button" href="/new/assign/">＋ Assign teacher</a></div>
+<p>Teachers {% for t in teachers %} · {{ t.first_name|default:t.username }} ({{ t.username }}){% endfor %}</p>
+<div class="scroll"><table><tr><th>Teacher</th><th>Batch</th><th>Subject</th><th>Access</th></tr>{% for a in assignments %}<tr><td>{{ a.teacher }}</td><td>{{ a.batch }}</td><td>{{ a.subject }}</td><td><form method="post" action="{% url 'revoke' a.pk %}">{% csrf_token %}<button class="text">Remove assignment</button></form></td></tr>{% endfor %}</table></div></section>
+<section><h2>Subject catalogue</h2><div class="scroll"><table><tr><th>Semester</th><th>Code</th><th>Subject</th><th>Credits</th></tr>{% for s in subjects %}<tr><td>{{ s.semester }}</td><td>{{ s.code }}</td><td>{{ s.name }}</td><td>{{ s.credits }}</td></tr>{% endfor %}</table></div></section>{% endblock %}

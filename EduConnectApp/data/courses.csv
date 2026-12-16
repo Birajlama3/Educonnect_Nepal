@@ -1,0 +1,40 @@
+code,subject,semester
+S101,Programming I,1
+S102,Mathematics I,1
+S103,Digital Logic,1
+S104,English,1
+S105,Computer Fundamentals,1
+S201,Programming II,2
+S202,Mathematics II,2
+S203,Web Technology,2
+S204,Accounting,2
+S205,Discrete Structures,2
+S301,Data Structures,3
+S302,Statistics,3
+S303,Computer Architecture,3
+S304,Database Systems,3
+S305,Communication,3
+S401,Algorithms,4
+S402,Operating Systems,4
+S403,Computer Networks,4
+S404,Software Engineering,4
+S405,Numerical Methods,4
+S501,Web Development,5
+S502,Information Systems,5
+S503,Artificial Intelligence,5
+S504,Computer Graphics,5
+S505,Research Methods,5
+S601,Machine Learning,6
+S602,Network Security,6
+S603,Data Mining,6
+S604,Mobile Development,6
+S605,IT Project Management,6
+S701,Deep Learning,7
+S702,Cloud Fundamentals,7
+S703,Business Analytics,7
+S704,Professional Ethics,7
+S705,IT Strategy,7
+NLP,Natural Language Processing,8
+DCC,Distributed and Cloud Computing,8
+SCA,Supply Chain Analytics,8
+PME,Principles of Management and Entrepreneurship in IT,8

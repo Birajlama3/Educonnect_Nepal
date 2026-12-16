@@ -1,0 +1,12 @@
+{% load static %}<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>EduConnect Nepal · Academic portal</title><link rel="stylesheet" href="{% static 'campus.css' %}"></head><body>
+{% if user.is_authenticated %}
+<header><div class="wrap bar"><a class="brand" href="/"><i>◈</i> EduConnect Nepal</a><nav>
+{% if user.is_superuser %}<a class="{% if nav == 'home' %}selected{% endif %}" href="/">Overview</a><a class="{% if nav == 'directory' %}selected{% endif %}" href="/students/">Students</a>{% endif %}
+{% if role == 'Teacher' or user.is_superuser %}<a class="{% if nav == 'gradebook' %}selected{% endif %}" href="/marks/">Gradebook</a>{% endif %}
+{% if user.is_superuser %}<a class="{% if nav == 'predictions' %}selected{% endif %}" href="/predictions/">Predictions</a><a class="{% if nav == "lab" %}selected{% endif %}" href="/models/">Model lab</a><a href="/setup/">Setup</a>{% elif role == 'Student' %}<a class="selected" href="/">My results</a>{% endif %}{% if role == "Parent" %}<a href="/">Family</a>{% endif %}<a href="/notices/">Notices</a></nav>
+<details class="account"><summary>{{ user.username }} ▾</summary><section><a href="/accounts/password/">Change password</a>{% if user.is_superuser %}<a href="/admin/auth/user/">Manage accounts</a>{% endif %}<form method="post" action="/accounts/logout/">{% csrf_token %}<button>Sign out</button></form></section></details></div></header>
+{% endif %}
+<main class="wrap">{% if role %}<div class="meta"><span>{{ role }} &nbsp; / &nbsp; Bachelor of Information Technology</span><span class="pill">Sample data</span></div>{% endif %}
+{% for message in messages %}<p class="notice">{{ message }}</p>{% endfor %}
+{% block main %}{% endblock %}
+{% if source %}<footer>EduConnect Nepal &nbsp; · &nbsp; {{ source.source }} &nbsp; · &nbsp; Synthetic records for academic demonstration</footer>{% endif %}</main></body></html>
