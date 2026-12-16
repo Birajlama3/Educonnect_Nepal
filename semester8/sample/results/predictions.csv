@@ -1,13 +1,13 @@
 batch_year,student_id,subject_code,subject_name,pre_pct,final_pct
-2024,101,NLP,Natural Language Processing,76.94391003,77.44700372
-2024,101,DCC,Distributed and Cloud Computing,79.68923118,80.21102003
-2024,101,SCA,Supply Chain Analytics,78.03321383,80.31124990
-2024,101,PME,Principles of Management and Entrepreneurship in IT,79.31299986,82.25427619
-2024,102,NLP,Natural Language Processing,63.27479040,63.15143207
-2024,102,DCC,Distributed and Cloud Computing,64.64912310,66.41969684
-2024,102,SCA,Supply Chain Analytics,63.98741630,66.47449465
-2024,102,PME,Principles of Management and Entrepreneurship in IT,65.45939575,68.17228251
-2024,103,NLP,Natural Language Processing,69.81116545,74.29631641
-2024,103,DCC,Distributed and Cloud Computing,74.33914236,75.96789716
-2024,103,SCA,Supply Chain Analytics,74.39481733,76.83766010
-2024,103,PME,Principles of Management and Entrepreneurship in IT,75.88999613,79.87900016
+2022,101,NLP,Natural Language Processing,76.94391003,77.44700372
+2022,101,DCC,Distributed and Cloud Computing,79.68923118,80.21102003
+2022,101,SCA,Supply Chain Analytics,78.03321383,80.31124990
+2022,101,PME,Principles of Management and Entrepreneurship in IT,79.31299986,82.25427619
+2022,102,NLP,Natural Language Processing,63.27479040,63.15143207
+2022,102,DCC,Distributed and Cloud Computing,64.64912310,66.41969684
+2022,102,SCA,Supply Chain Analytics,63.98741630,66.47449465
+2022,102,PME,Principles of Management and Entrepreneurship in IT,65.45939575,68.17228251
+2022,103,NLP,Natural Language Processing,69.81116545,74.29631641
+2022,103,DCC,Distributed and Cloud Computing,74.33914236,75.96789716
+2022,103,SCA,Supply Chain Analytics,74.39481733,76.83766010
+2022,103,PME,Principles of Management and Entrepreneurship in IT,75.88999613,79.87900016
