@@ -17,8 +17,8 @@ from django.core.management import call_command
 from django.core.wsgi import get_wsgi_application
 from django.contrib.staticfiles.handlers import StaticFilesHandler
 from django.core.servers.basehttp import ThreadedWSGIServer, WSGIRequestHandler
-from EduConnectApp.portal.models import Fit, Student, Mark, Prediction
-from EduConnectApp.portal.seed import load
+from portal.models import Fit, Student, Mark, Prediction
+from portal.seed import load
 from django.db import connections
 
 
